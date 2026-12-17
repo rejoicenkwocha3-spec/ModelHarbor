@@ -1,0 +1,5 @@
+import Link from 'next/link';
+import { PageHero, Section } from '@/components/ui';
+import { brand } from '@/data/site';
+export const metadata = { title: 'Press' };
+export default function Page() { return (<><PageHero eyebrow="Company" title="Press" lead={`Resources for covering ${brand.name}.`} accent="blue" /><Section className="!pt-4"><div className="grid gap-4 md:grid-cols-2"><div className="card p-7"><h3 className="text-[24px]">Brand assets</h3><p className="mt-2 text-black/60">Download the ModelHarbor logo for editorial use.</p><div className="mt-5 flex items-center gap-6 rounded-md bg-white p-6 border border-black/10"><img src="/logo@2x.png" alt="ModelHarbor logo" className="h-20" /></div><a href="/logo@2x.png" download className="btn mt-5">Download PNG</a></div><div className="card p-7"><h3 className="text-[24px]">Media inquiries</h3><p className="mt-2 text-black/60">Email {brand.email} or use the contact form with the topic “Press”.</p><Link href="/contact-sales?topic=Press" className="btn mt-5">Contact us</Link></div></div></Section></>); }

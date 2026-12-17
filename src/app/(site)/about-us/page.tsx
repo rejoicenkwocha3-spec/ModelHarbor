@@ -1,0 +1,8 @@
+import Link from 'next/link';
+import { PageHero, Section, CtaBand } from '@/components/ui';
+import { brand } from '@/data/site';
+export const metadata = { title: 'About us' };
+const values = [['Open by default', 'We believe open models and open tooling make AI better for everyone.'], ['Measured claims', 'We publish what we can measure and label what we cannot.'], ['Developer first', 'Compatible APIs, honest docs and predictable pricing.'], ['Operational craft', 'Reliability is a feature; we treat on-call as part of the product.']];
+export default function Page() { return (<><PageHero eyebrow="Company" title={`About ${brand.name}`} lead="We are building the cloud where open-source AI models are run, tuned and scaled — a harbor for every model your product needs." accent="cyan"><Link href="/careers" className="btn">Careers</Link></PageHero>
+  <Section className="!pt-4"><div className="grid gap-12 lg:grid-cols-2"><div><h2 className="h-sec">Why we exist</h2></div><div className="prose-mh"><p>Open models now rival closed ones for many tasks, but running them well is hard: capacity planning, kernels, batching, quantization and observability all sit between a checkpoint and a reliable product.</p><p>ModelHarbor packages that work into one platform: an OpenAI-compatible API for fast starts, dedicated capacity when you need control, and training tools when you want a model that is yours.</p></div></div></Section>
+  <Section className="!pt-0"><h2 className="h-sec mb-10">What we value</h2><div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">{values.map(([t, d]) => <div key={t} className="card p-6"><h3 className="text-[22px]">{t}</h3><p className="mt-2 text-black/60">{d}</p></div>)}</div></Section><CtaBand /></>); }

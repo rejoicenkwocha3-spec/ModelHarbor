@@ -1,0 +1,3 @@
+import { PageHero, Section } from '@/components/ui';
+export const metadata = { title: 'Cookie Policy' };
+export default function Page() { return (<><PageHero eyebrow="Legal" title="Cookie Policy" lead="Last updated: December 17, 2026" accent="cyan" /><Section className="!pt-4"><div className="prose-mh mx-auto max-w-3xl"><p>We use a small number of cookies.</p><h2>Essential cookies</h2><p>Authentication session cookies set by Supabase keep you signed in. These are required for the console to work.</p><h2>Analytics</h2><p>We do not use advertising cookies. If analytics are added later this page will be updated.</p></div></Section></>); }
